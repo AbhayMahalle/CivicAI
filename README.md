@@ -269,7 +269,7 @@ Built for the **AI for Bharat Hackathon** — AI for Communities Track.
 
 ## License
 
-MIT License
+MIT License!
 
 ---
 
